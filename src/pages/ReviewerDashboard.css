@@ -1,0 +1,64 @@
+/*=====================================
+  REVIEWER DASHBOARD STYLES
+=====================================*/
+
+/* --- General Layout --- */
+.reviewer-dashboard-layout {
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding: 2rem 0;
+}
+
+/* --- Movie Cards --- */
+.movie-review-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease-in-out;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.movie-review-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.movie-review-card .card-body {
+    padding: 1.5rem;
+}
+
+.movie-review-card .card-title {
+    font-weight: 700;
+    color: #343a40;
+}
+
+.movie-review-card .card-text {
+    font-size: 0.9rem;
+}
+
+/* --- Movie Poster Image --- */
+/* This ensures the image fills its container without distortion */
+.movie-review-card .movie-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+/* --- Review Form --- */
+.review-form h6 {
+    font-weight: 600;
+    color: #495057;
+}
+
+.review-form .form-control {
+    border-radius: 8px;
+}
+
+.review-form .btn {
+    font-weight: 600;
+    border-radius: 8px;
+}

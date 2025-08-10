@@ -1,0 +1,61 @@
+/* Custom styles for the movie cards and banners */
+.discover-movies-layout {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Featured Movie Banner Styles */
+.featured-movie-banner {
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+}
+
+.banner-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 40%, rgba(0, 0, 0, 0) 100%);
+  z-index: 2;
+}
+
+.banner-content {
+  z-index: 3;
+}
+
+/* Movie Card Styles */
+.movie-card-header {
+  height: 250px;
+  overflow: hidden;
+}
+
+.movie-card-header .card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-rating-badge, .movie-tag-badge {
+  position: absolute;
+  top: 10px;
+}
+
+.movie-rating-badge {
+  right: 10px;
+}
+
+.movie-tag-badge {
+  left: 10px;
+}

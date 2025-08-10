@@ -1,0 +1,12 @@
+/* Basic styling for the Settings page */
+body.dark-mode {
+    background-color: #343a40 !important;
+    color: #f8f9fa !important;
+}
+body.dark-mode .card {
+    background-color: #454d55 !important;
+    color: #f8f9fa !important;
+}
+body.dark-mode .card .text-muted {
+    color: #ced4da !important;
+}

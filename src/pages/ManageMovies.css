@@ -1,0 +1,22 @@
+.manage-movies-layout {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.movie-management-table {
+  vertical-align: middle;
+}
+
+.movie-poster {
+  width: 60px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.movie-management-table td p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 300px;
+}
